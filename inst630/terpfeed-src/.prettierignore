@@ -1,0 +1,7 @@
+node_modules
+# Generated site and copied sample files
+../terpfeed
+public/games
+public/data
+public/media
+package-lock.json
