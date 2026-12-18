@@ -146,7 +146,9 @@ I used Claude (Anthropic's Claude Opus 5.5 model, through Claude Code in the Cla
 | Accessibility, layout and rubric checks      | Ran scripted checks for errors, overflow, headings, labels, focus and contrast, and fixed what they found                                        | Asked for the checks and went through the results                                                                                |
 | Documentation                                | Drafted the README and an earlier version of this report                                                                                         | Rewrote this report in my own words                                                                                              |
 
-What I learned and checked myself: I reviewed every part of the code across the entire codebase for checking correct functionality and compliance to the MVC model. I tested every main workflow myself in the browser.
+What I checked myself: I reviewed every part of the code across the entire codebase for checking correct functionality and compliance to the MVC model. I tested every main workflow myself in the browser.
+
+What I learned: I learned that AI models are great at writing code and make the process very efficient. However, we can't fully depend on them for usability, accessibility and user experience validation, as those aspects of an application need to be reviewed by a human and corrected for superior human-application interaction. While reviewing the codebase I also learnt a lot about structuring the code in an MVC structure and why it is important to do so.
 
 ## Credits
 
