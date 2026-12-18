@@ -610,8 +610,10 @@ main {
   border: 1px dashed var(--border);
   border-radius: var(--radius);
 }
-.empty h3 {
+/* Same look whatever the heading level (h1 on not-found pages, h3 elsewhere). */
+.empty__title {
   color: var(--text);
+  font-size: 1.5rem;
 }
 
 /* ---------- Explore ---------- */
@@ -2368,18 +2370,6 @@ fieldset.field legend {
 .admin-panel__h span {
   color: var(--accent-ink);
 }
-.admin-panel__block {
-  padding-top: 16px;
-  margin-top: 16px;
-  border-top: 1px solid var(--border);
-}
-.admin-panel__block h3 {
-  font-family: var(--font-body);
-  font-size: 0.95rem;
-  margin-bottom: 10px;
-  display: flex;
-  align-items: center;
-}
 .admin-requests {
   list-style: none;
   margin: 0;
@@ -2416,11 +2406,6 @@ fieldset.field legend {
 }
 .pending-requests .tab-count {
   margin-left: 4px;
-}
-.admin-panel__block--first {
-  border-top: 0;
-  margin-top: 8px;
-  padding-top: 0;
 }
 
 /* ---------- Notification bell ---------- */

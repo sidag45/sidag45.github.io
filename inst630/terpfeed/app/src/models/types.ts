@@ -91,6 +91,5 @@ export interface SearchResult {
 }
 
 export type PickSection = "classes" | "sports" | "interests";
-export const PICK_SECTIONS: PickSection[] = ["classes", "sports", "interests"];
 
 export type LoadStatus = "idle" | "loading" | "ready" | "error";

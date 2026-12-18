@@ -10,7 +10,7 @@ export function ListingPage() {
   if (c.status === "error")
     return (
       <div className="container">
-        <LoadError />
+        <LoadError level={1} />
       </div>
     );
   if (c.status !== "ready")
@@ -22,7 +22,7 @@ export function ListingPage() {
   if (!c.listing) {
     return (
       <div className="container">
-        <EmptyState title="Listing not found">
+        <EmptyState level={1} title="Listing not found">
           <p>It may have been sold and removed, or it was posted in a different browser.</p>
           <a className="btn btn--primary" href="market.html">
             Back to Buy &amp; Sell

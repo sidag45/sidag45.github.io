@@ -24,10 +24,23 @@
       rel="stylesheet"
     />
     <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml" />
-    <script type="module" crossorigin src="./assets/main-CHx-LNJo.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/main-ujlBd-il.css">
+    <script type="module" crossorigin src="./assets/main-5795kJRK.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/main-CdkYrt-I.css">
   </head>
   <body data-page="friends">
     <div id="root"></div>
+    <p id="source-note" hidden>
+      This is a source file, which browsers can't run. Open <code>inst630/terpfeed/index.html</code> instead, or run
+      <code>npm run dev</code>.
+    </p>
+    <script>
+      // Shown only when a page in app/ is opened directly and the app can't start.
+      addEventListener("load", () =>
+        setTimeout(() => {
+          if (location.pathname.includes("/app/") && !document.getElementById("root").children.length)
+            document.getElementById("source-note").hidden = false;
+        }, 800),
+      );
+    </script>
   </body>
 </html>

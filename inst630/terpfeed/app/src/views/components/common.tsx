@@ -11,19 +11,6 @@ export function GroupIcon({ group, large = false }: { group: Pick<Group, "name">
   );
 }
 
-export function FollowButton(props: { following: boolean; onToggle: () => void; className?: string }) {
-  const { following, onToggle, className = "btn--sm" } = props;
-  return (
-    <button
-      className={`btn ${following ? "btn--ghost" : "btn--primary"} ${className}`}
-      aria-pressed={following}
-      onClick={onToggle}
-    >
-      {following ? "Following" : "Follow"}
-    </button>
-  );
-}
-
 /** Join, follow, request or leave a group. The label says where you stand:
     open groups: Follow / Following; request-only groups: Request to join / Requested / Member; Admin. */
 export function JoinButton(props: { group: Group; status: Membership; onToggle: () => void; className?: string }) {
@@ -79,18 +66,27 @@ export function EventRow({ post, subtitle }: { post: EventPost; subtitle: string
   );
 }
 
-export function EmptyState(props: { title: string; children?: ReactNode; role?: "alert"; className?: string }) {
+/** A message in place of content. Use level 1 when the message is the whole page (a "not found" page),
+    so the page still has a top-level heading. */
+export function EmptyState(props: {
+  title: string;
+  children?: ReactNode;
+  role?: "alert";
+  className?: string;
+  level?: 1 | 2 | 3;
+}) {
+  const Heading = `h${props.level ?? 3}` as "h1" | "h2" | "h3";
   return (
     <div className={`empty ${props.className ?? ""}`} role={props.role}>
-      <h3>{props.title}</h3>
+      <Heading className="empty__title">{props.title}</Heading>
       {props.children}
     </div>
   );
 }
 
-export function LoadError() {
+export function LoadError(props: { level?: 1 | 2 | 3 }) {
   return (
-    <EmptyState title="Couldn't load TerpFeed data" role="alert">
+    <EmptyState title="Couldn't load TerpFeed data" role="alert" level={props.level}>
       <p>
         If you opened this file directly from your computer, run it through a local server (for example{" "}
         <code>npm run preview</code>) or the published site instead.

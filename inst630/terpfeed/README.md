@@ -16,6 +16,10 @@ Everything for TerpFeed is in `inst630/terpfeed/`.
 
 `app/index.html` and the other files in `app/` are source files that load TypeScript, which browsers can't run directly, so they show a blank page with Live Server. Open the built `index.html` in this folder instead, or run `npm run dev`.
 
+## AI use
+
+Much of this code was written with Claude (Anthropic), through Claude Code, at the author's direction. Commits that include AI-written code end with a `Co-Authored-By: Claude` line. The final project report has the full acknowledgement, written to the ACM standard.
+
 ## Architecture: Model, View, Controller
 
 The code in `app/src/` is split into three layers, and each layer only talks to the one next to it.

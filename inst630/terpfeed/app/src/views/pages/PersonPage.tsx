@@ -9,7 +9,7 @@ export function PersonPage() {
   if (c.status === "error")
     return (
       <div className="container">
-        <LoadError />
+        <LoadError level={1} />
       </div>
     );
   if (c.status !== "ready")
@@ -21,7 +21,7 @@ export function PersonPage() {
   if (!c.person) {
     return (
       <div className="container">
-        <EmptyState title="Student not found">
+        <EmptyState level={1} title="Student not found">
           <p>This profile doesn't exist.</p>
           <a className="btn btn--primary" href="friends.html">
             Find people

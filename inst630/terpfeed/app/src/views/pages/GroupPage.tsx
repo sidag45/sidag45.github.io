@@ -14,7 +14,7 @@ export function GroupPage() {
   if (c.status === "error")
     return (
       <div className="container">
-        <LoadError />
+        <LoadError level={1} />
       </div>
     );
   if (c.status !== "ready")
@@ -26,7 +26,7 @@ export function GroupPage() {
   if (!c.group) {
     return (
       <div className="container">
-        <EmptyState title="Group not found">
+        <EmptyState level={1} title="Group not found">
           <p>This group doesn't exist or may have been removed.</p>
           <a className="btn btn--primary" href="explore.html">
             Explore groups

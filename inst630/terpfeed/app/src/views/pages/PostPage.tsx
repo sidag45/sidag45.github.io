@@ -47,7 +47,7 @@ export function PostPage() {
   if (c.status === "error")
     return (
       <div className="container">
-        <LoadError />
+        <LoadError level={1} />
       </div>
     );
   if (c.status !== "ready")
@@ -59,7 +59,7 @@ export function PostPage() {
   if (!c.post) {
     return (
       <div className="container">
-        <EmptyState title="Post not found">
+        <EmptyState level={1} title="Post not found">
           <p>This post doesn't exist or may have been removed.</p>
           <a className="btn btn--primary" href="feed.html">
             Back to your feed

@@ -15,7 +15,7 @@ export function GamePage() {
   if (c.status === "error")
     return (
       <div className="container">
-        <LoadError />
+        <LoadError level={1} />
       </div>
     );
   if (c.status !== "ready")
@@ -27,7 +27,7 @@ export function GamePage() {
   if (!c.game) {
     return (
       <div className="container">
-        <EmptyState title="Game not found">
+        <EmptyState level={1} title="Game not found">
           <p>It may have been deleted, or it was uploaded in a different browser.</p>
           <a className="btn btn--primary" href="games.html">
             Browse games
