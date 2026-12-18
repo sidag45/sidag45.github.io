@@ -3,8 +3,6 @@
 INST630 Programming Human-Centered Interfaces, Fall 2026
 Siddharth Agarwal, December 2026
 
-<!-- Before submitting, fill in every [bracketed] item. They are in "Features", "AI use" and "Credits". -->
-
 ## Summary
 
 TerpFeed is one feed for everything a UMD student follows: classes, clubs, sports teams and interest groups. It's a working front-end prototype built in React and TypeScript, organized as model, view and controller. There's no server. Sample data loads from JSON files, and each student's account, follows, posts and settings are saved in their own browser with localStorage.
@@ -141,14 +139,14 @@ I used Claude (Anthropic's Claude Opus 5.5 model, through Claude Code in the Cla
 | Part of the project                          | What Claude did                                                                                                                                  | What I did                                                                                                                       |
 | -------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------- |
 | Concept and features                         | Suggested wording and small design details                                                                                                       | Chose the idea, the audience and every feature; asked for each change and decided what to keep                                   |
-| Original plain JavaScript version (Nov 2026) | Nothing this was built by hand by me                                                                                                             | Build a landing page for the application                                                                                         |
+| Original plain JavaScript version (Nov 2026) | Nothing. I built this version by hand.                                                                                                           | Built a landing page for the application                                                                                         |
 | React and TypeScript rebuild with MVC        | Wrote most of the TypeScript, React components and CSS                                                                                           | Asked for the conversion, reviewed the pages in the browser and asked for fixes                                                  |
 | Features added in December                   | Wrote the code for the features I asked for, from onboarding search to Friends, Games, Buy & Sell, join requests, notifications and member lists | Decided what each feature should do; tested each one and asked for corrections                                                   |
 | Sample data and media                        | Wrote the fictional students, posts, comments, listings and SVG illustrations, and downloaded the course list from api.umd.io                    | Chose what content to include; collected the Buy & Sell photos; supplied the Paper Toss game, which I made back in October 2026. |
 | Accessibility, layout and rubric checks      | Ran scripted checks for errors, overflow, headings, labels, focus and contrast, and fixed what they found                                        | Asked for the checks and went through the results                                                                                |
 | Documentation                                | Drafted the README and an earlier version of this report                                                                                         | Rewrote this report in my own words                                                                                              |
 
-What I learned and checked myself: I reviewed every part of the code as the entire codebase for checking correct functionality and compliance to the MVC model. I tested every main workflow myself in the browser.
+What I learned and checked myself: I reviewed every part of the code across the entire codebase for checking correct functionality and compliance to the MVC model. I tested every main workflow myself in the browser.
 
 ## Credits
 
@@ -163,7 +161,7 @@ These are all the outside code, data and fonts TerpFeed uses. Everything else wa
 | Inter and Host Grotesk                                   | Body and heading fonts         | [Google Fonts](https://fonts.google.com), SIL Open Font License                                                                                     |
 | Spring 2027 course list (3,908 courses, 207 departments) | Class search in onboarding     | [umd.io](https://umd.io), the student-run UMD API, saved as JSON in December 2026                                                                   |
 | Sports and rec options                                   | Onboarding choices             | UMD RecWell club sports, intramurals and programs, summarized by hand                                                                               |
-| Paper Toss game                                          | The bundled game               | Made by me; uses MediaPipe Tasks Vision (Google, Apache 2.0)                                                                                        |
+| Paper Toss game                                          | The bundled game               | Made by me; uses MediaPipe Tasks Vision (Google, Apache 2.0) and the Archivo, Caveat and IBM Plex Mono fonts (SIL Open Font License)                |
 | Buy & Sell photos                                        | Listing images                 | Product photos I found through Google Images. Each belongs to the site or seller that published it, and is used here only for this class prototype. |
 | Post illustrations, sample video and captions            | Post media                     | Original SVG illustrations and a sample video made for this project                                                                                 |
 | Students, posts, comments and listings                   | Sample content                 | Made up for this project; any resemblance to real people is unintended                                                                              |
