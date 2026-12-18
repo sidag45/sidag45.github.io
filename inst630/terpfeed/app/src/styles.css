@@ -2355,10 +2355,6 @@ fieldset.field legend {
   color: var(--text-muted);
   max-width: 60ch;
 }
-.admin-panel {
-  margin-bottom: 24px;
-  border-left: 3px solid var(--accent-ink);
-}
 .admin-panel__h {
   font-family: var(--font-body);
   font-size: 1.05rem;
