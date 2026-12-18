@@ -1,0 +1,268 @@
+[
+  {
+    "id": "p1",
+    "groupId": "inst711",
+    "type": "announcement",
+    "title": "Midterm room changed to HBK 0302",
+    "body": "The midterm on Tuesday is now in Hornbake 0302, not our usual room. Same time. Bring a pencil and your student ID.",
+    "createdAt": "2026-12-17T09:15:00",
+    "important": true,
+    "pinned": false,
+    "media": {
+      "type": "images",
+      "images": [
+        {
+          "src": "media/hbk-0302-map.svg",
+          "alt": "Floor map of Hornbake Library's ground floor. Room 0302 is highlighted in red near the main entrance."
+        }
+      ]
+    },
+    "likes": 42
+  },
+  {
+    "id": "p2",
+    "groupId": "inst631",
+    "type": "announcement",
+    "title": "Project 2 rubric posted",
+    "body": "The rubric for Project 2 is on Canvas. Read it before Friday's studio. Office hours move to Thursday 3 to 5pm this week.",
+    "createdAt": "2026-12-17T08:00:00",
+    "important": false,
+    "pinned": true,
+    "likes": 18
+  },
+  {
+    "id": "p3",
+    "groupId": "terp-tennis",
+    "type": "event",
+    "title": "Tennis Meetup: hit the court",
+    "body": "Game on! We're hosting a community tennis session with matches, drills and great company. Expect fast rallies and friendly competition. All levels welcome.",
+    "createdAt": "2026-12-15T18:30:00",
+    "eventStart": "2027-04-24T09:00:00",
+    "eventEnd": "2027-04-24T12:00:00",
+    "location": "123 Anywhere St., Any City",
+    "rsvpCount": 18,
+    "important": false,
+    "pinned": false,
+    "media": {
+      "type": "images",
+      "images": [
+        {
+          "src": "media/tennis-social.svg",
+          "alt": "Illustration of a tennis court with a ball and two racquets."
+        }
+      ]
+    },
+    "fixedDates": true,
+    "likes": 27
+  },
+  {
+    "id": "p4",
+    "groupId": "terp-tennis",
+    "type": "announcement",
+    "title": "Fall court schedule",
+    "body": "We hit Tuesdays and Thursdays from 7 to 9pm on Courts 3 to 6 at Campus Rec. Bring your own racquet; balls are provided.",
+    "createdAt": "2026-10-07T12:00:00",
+    "important": false,
+    "pinned": true,
+    "likes": 9
+  },
+  {
+    "id": "p5",
+    "groupId": "ux-club",
+    "type": "event",
+    "title": "Portfolio review night",
+    "body": "Bring two or three case studies. Designers from DC agencies will give one-on-one feedback in 15-minute slots.",
+    "createdAt": "2026-12-16T14:00:00",
+    "eventStart": "2027-01-14T18:00:00",
+    "eventEnd": "2027-01-14T20:00:00",
+    "location": "Hornbake Library, Room 2119",
+    "rsvpCount": 34,
+    "important": false,
+    "pinned": false,
+    "likes": 33
+  },
+  {
+    "id": "p6",
+    "groupId": "inst630",
+    "type": "announcement",
+    "title": "Final project checkpoint due Friday",
+    "body": "Submit your checkpoint report on ELMS by Friday at 11:59pm. Include your GitHub repository and published site URL.",
+    "createdAt": "2026-12-16T10:00:00",
+    "important": true,
+    "pinned": true,
+    "media": {
+      "type": "link",
+      "url": "https://elms.umd.edu",
+      "domain": "elms.umd.edu",
+      "title": "ELMS-Canvas: Final project checkpoint",
+      "description": "Submit your checkpoint report, GitHub repository link and published site URL.",
+      "image": "media/link-assignment.svg"
+    },
+    "likes": 51
+  },
+  {
+    "id": "p7",
+    "groupId": "inst630",
+    "type": "event",
+    "title": "JavaScript debugging lab",
+    "body": "Optional lab on using the browser console and breakpoints. Bring your laptop and your current project.",
+    "createdAt": "2026-12-14T16:00:00",
+    "eventStart": "2027-01-12T16:00:00",
+    "eventEnd": "2027-01-12T17:30:00",
+    "location": "Hornbake Library, Room 0108",
+    "rsvpCount": 22,
+    "important": false,
+    "pinned": false,
+    "likes": 14
+  },
+  {
+    "id": "p8",
+    "groupId": "hackers",
+    "type": "event",
+    "title": "Hack night: build a web app in 3 hours",
+    "body": "Pizza, mentors and a starter template. Teams of up to four. No experience needed.",
+    "createdAt": "2026-12-13T12:00:00",
+    "eventStart": "2027-01-15T19:00:00",
+    "eventEnd": "2027-01-15T22:00:00",
+    "location": "Iribe Center, Room 0318",
+    "rsvpCount": 61,
+    "important": false,
+    "pinned": false,
+    "media": {
+      "type": "video",
+      "src": "media/hack-night.mp4",
+      "poster": "media/hack-night-poster.jpg",
+      "captions": "media/hack-night.vtt",
+      "title": "Hack night in 9 seconds",
+      "duration": "0:09"
+    },
+    "likes": 38
+  },
+  {
+    "id": "p9",
+    "groupId": "club-running",
+    "type": "announcement",
+    "title": "Turkey Trot carpool sign-up",
+    "body": "We are carpooling to the Thanksgiving 5K. Add your name to the sheet in GroupMe by Sunday if you need a ride.",
+    "createdAt": "2026-12-15T07:30:00",
+    "important": false,
+    "pinned": false,
+    "likes": 11
+  },
+  {
+    "id": "p10",
+    "groupId": "xr-lab",
+    "type": "event",
+    "title": "Quest 3 open lab",
+    "body": "Try the lab's headsets and see student projects. Sign the equipment waiver at the door.",
+    "createdAt": "2026-12-12T11:00:00",
+    "eventStart": "2027-01-13T15:00:00",
+    "eventEnd": "2027-01-13T17:00:00",
+    "location": "Iribe Center, Room 1207",
+    "rsvpCount": 15,
+    "important": false,
+    "pinned": false,
+    "media": {
+      "type": "images",
+      "images": [
+        {
+          "src": "media/xr-headset.svg",
+          "alt": "Illustration of a VR headset on a table in the XR lab."
+        },
+        {
+          "src": "media/xr-demo.svg",
+          "alt": "Illustration of a student wearing a headset in front of a projected 3D cube."
+        }
+      ]
+    },
+    "likes": 22
+  },
+  {
+    "id": "p11",
+    "groupId": "startup-shell",
+    "type": "announcement",
+    "title": "Spring cohort applications open",
+    "body": "Applications for the spring cohort close December 5. Solo founders and teams are welcome to apply.",
+    "createdAt": "2026-12-11T09:00:00",
+    "important": false,
+    "pinned": false,
+    "media": {
+      "type": "link",
+      "url": "https://startupshell.org",
+      "domain": "startupshell.org",
+      "title": "Startup Shell: Spring cohort application",
+      "description": "Apply to join a cohort of student founders building startups at UMD.",
+      "image": "media/link-startup.svg"
+    },
+    "likes": 16
+  },
+  {
+    "id": "p12",
+    "groupId": "women-in-tech",
+    "type": "event",
+    "title": "Mentorship mixer",
+    "body": "Meet mentors from local tech companies. Light food provided. Business casual.",
+    "createdAt": "2026-12-10T13:00:00",
+    "eventStart": "2027-01-27T17:30:00",
+    "eventEnd": "2027-01-27T19:30:00",
+    "location": "Stamp Student Union, Prince George's Room",
+    "rsvpCount": 47,
+    "important": false,
+    "pinned": false,
+    "likes": 19
+  },
+  {
+    "id": "p13",
+    "groupId": "inst631",
+    "type": "event",
+    "title": "Studio critique",
+    "body": "Bring printed copies of your Project 2 prototype for peer critique.",
+    "createdAt": "2026-12-09T10:00:00",
+    "eventStart": "2027-01-11T14:00:00",
+    "eventEnd": "2027-01-11T15:15:00",
+    "location": "Hornbake Library, Room 0302",
+    "rsvpCount": 40,
+    "important": false,
+    "pinned": false,
+    "likes": 8
+  },
+  {
+    "id": "p14",
+    "groupId": "climbing",
+    "type": "announcement",
+    "title": "Wall closed this weekend",
+    "body": "The Eppley wall is closed Saturday and Sunday for route setting. Sessions resume Monday.",
+    "createdAt": "2026-12-17T07:00:00",
+    "important": true,
+    "pinned": false,
+    "media": {
+      "type": "images",
+      "images": [
+        {
+          "src": "media/climbing-closed.svg",
+          "alt": "Climbing wall with yellow tape across it reading Closed this weekend."
+        }
+      ]
+    },
+    "likes": 12
+  },
+  {
+    "id": "p15",
+    "groupId": "ux-research",
+    "type": "announcement",
+    "title": "This week's reading: think-aloud protocols",
+    "body": "We are discussing chapter 6 of Observing the User Experience on Wednesday. Come with one question.",
+    "createdAt": "2026-12-14T09:00:00",
+    "important": false,
+    "pinned": false,
+    "media": {
+      "type": "link",
+      "url": "https://www.nngroup.com/articles/thinking-aloud-the-1-usability-tool/",
+      "domain": "nngroup.com",
+      "title": "Thinking Aloud: The #1 Usability Tool",
+      "description": "Nielsen Norman Group's introduction to the think-aloud method for usability testing.",
+      "image": "media/link-reading.svg"
+    },
+    "likes": 7
+  }
+]

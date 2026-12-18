@@ -1,0 +1,337 @@
+{
+ "note": "Sample comments from fictional students.",
+ "comments": [
+  {
+   "id": "c1",
+   "postId": "p1",
+   "author": "Priya Raman",
+   "hoursAgo": 3,
+   "text": "Thank you for the map, I would have gone to the old room for sure."
+  },
+  {
+   "id": "c2",
+   "postId": "p1",
+   "author": "Aisha Patel",
+   "hoursAgo": 2,
+   "text": "Is it the same time as the original schedule?"
+  },
+  {
+   "id": "c3",
+   "postId": "p1",
+   "author": "Diego Santos",
+   "hoursAgo": 1,
+   "text": "Yes, same time. Just the room changed.",
+   "parentId": "c2"
+  },
+  {
+   "id": "c14",
+   "postId": "p2",
+   "author": "Priya Raman",
+   "hoursAgo": 14,
+   "text": "The rubric weights the usability test section a lot more than Project 1 did."
+  },
+  {
+   "id": "c15",
+   "postId": "p2",
+   "author": "Emma Johnson",
+   "hoursAgo": 12,
+   "text": "Are Thursday office hours in the same room?"
+  },
+  {
+   "id": "c16",
+   "postId": "p2",
+   "author": "Aisha Patel",
+   "hoursAgo": 10,
+   "text": "Yes, same room. I checked with the TA.",
+   "parentId": "c15"
+  },
+  {
+   "id": "c4",
+   "postId": "p3",
+   "author": "Noah Williams",
+   "hoursAgo": 20,
+   "text": "Count me in. Is there a sign-up sheet for pairs?"
+  },
+  {
+   "id": "c5",
+   "postId": "p3",
+   "author": "Maya Chen",
+   "hoursAgo": 18,
+   "text": "First time playing in a while, hope beginners are okay!"
+  },
+  {
+   "id": "c17",
+   "postId": "p3",
+   "author": "Arjun Mehta",
+   "hoursAgo": 15,
+   "text": "Bringing an extra racquet if anyone needs one."
+  },
+  {
+   "id": "c18",
+   "postId": "p3",
+   "author": "Zoe Taylor",
+   "hoursAgo": 11,
+   "text": "Can I come just for the drills part?"
+  },
+  {
+   "id": "c19",
+   "postId": "p4",
+   "author": "Noah Williams",
+   "hoursAgo": 80,
+   "text": "Are Thursday sessions still on during finals week?"
+  },
+  {
+   "id": "c20",
+   "postId": "p4",
+   "author": "Maya Chen",
+   "hoursAgo": 70,
+   "text": "Thanks for keeping balls stocked, that helps a lot."
+  },
+  {
+   "id": "c21",
+   "postId": "p5",
+   "author": "Hana Kim",
+   "hoursAgo": 40,
+   "text": "Do we need to bring printed portfolios or is a laptop fine?"
+  },
+  {
+   "id": "c22",
+   "postId": "p5",
+   "author": "Emma Johnson",
+   "hoursAgo": 36,
+   "text": "Laptop worked fine last semester.",
+   "parentId": "c21"
+  },
+  {
+   "id": "c23",
+   "postId": "p5",
+   "author": "Priya Raman",
+   "hoursAgo": 30,
+   "text": "Signing up for a slot now. The feedback last time was really useful."
+  },
+  {
+   "id": "c6",
+   "postId": "p6",
+   "author": "Jordan Alvarez",
+   "hoursAgo": 30,
+   "text": "Does the checkpoint need the site to be fully deployed, or just a working link?"
+  },
+  {
+   "id": "c7",
+   "postId": "p6",
+   "author": "Arjun Mehta",
+   "hoursAgo": 28,
+   "text": "A working published link is enough for the checkpoint.",
+   "parentId": "c6"
+  },
+  {
+   "id": "c24",
+   "postId": "p6",
+   "author": "Diego Santos",
+   "hoursAgo": 20,
+   "text": "Does the GitHub repo need to be public?"
+  },
+  {
+   "id": "c25",
+   "postId": "p6",
+   "author": "Maya Chen",
+   "hoursAgo": 16,
+   "text": "Mine is public so the graders can open it without asking for access.",
+   "parentId": "c24"
+  },
+  {
+   "id": "c26",
+   "postId": "p7",
+   "author": "Diego Santos",
+   "hoursAgo": 50,
+   "text": "Will this cover debugging fetch() errors? Mine keep failing on file://."
+  },
+  {
+   "id": "c27",
+   "postId": "p7",
+   "author": "Arjun Mehta",
+   "hoursAgo": 44,
+   "text": "That's a local server issue. Bring your laptop and we'll look at it.",
+   "parentId": "c26"
+  },
+  {
+   "id": "c28",
+   "postId": "p7",
+   "author": "Maya Chen",
+   "hoursAgo": 40,
+   "text": "Breakpoints changed my life. Highly recommend going."
+  },
+  {
+   "id": "c8",
+   "postId": "p8",
+   "author": "Grace Liu",
+   "hoursAgo": 40,
+   "text": "Bringing a team of three, any room for one more?"
+  },
+  {
+   "id": "c9",
+   "postId": "p8",
+   "author": "Ethan Brooks",
+   "hoursAgo": 36,
+   "text": "Will there be vegetarian pizza?"
+  },
+  {
+   "id": "c46",
+   "postId": "p8",
+   "author": "Jordan Alvarez",
+   "hoursAgo": 34,
+   "text": "Teams of up to four, so yes. Grab a spot at our table.",
+   "parentId": "c8"
+  },
+  {
+   "id": "c29",
+   "postId": "p8",
+   "author": "Omar Haddad",
+   "hoursAgo": 30,
+   "text": "Is the starter template React or plain JavaScript?"
+  },
+  {
+   "id": "c30",
+   "postId": "p9",
+   "author": "Zoe Taylor",
+   "hoursAgo": 60,
+   "text": "I can drive four people from Lot 4."
+  },
+  {
+   "id": "c31",
+   "postId": "p9",
+   "author": "Noah Williams",
+   "hoursAgo": 55,
+   "text": "Put me down for a seat, thanks Zoe!",
+   "parentId": "c30"
+  },
+  {
+   "id": "c32",
+   "postId": "p9",
+   "author": "Jordan Alvarez",
+   "hoursAgo": 48,
+   "text": "Is the carpool leaving before or after the 5K warm-up?"
+  },
+  {
+   "id": "c10",
+   "postId": "p10",
+   "author": "Kwame Mensah",
+   "hoursAgo": 50,
+   "text": "The hand-tracking demo last time was amazing."
+  },
+  {
+   "id": "c33",
+   "postId": "p10",
+   "author": "Omar Haddad",
+   "hoursAgo": 45,
+   "text": "Can we bring our own Unity builds to test on the headsets?"
+  },
+  {
+   "id": "c34",
+   "postId": "p10",
+   "author": "Grace Liu",
+   "hoursAgo": 40,
+   "text": "Waiver signed. See you there."
+  },
+  {
+   "id": "c11",
+   "postId": "p11",
+   "author": "Liam O'Connor",
+   "hoursAgo": 60,
+   "text": "Does the cohort accept ideas that are still at the research stage?"
+  },
+  {
+   "id": "c35",
+   "postId": "p11",
+   "author": "Sofia Martinez",
+   "hoursAgo": 55,
+   "text": "Applying with two friends from INST414, wish us luck."
+  },
+  {
+   "id": "c36",
+   "postId": "p11",
+   "author": "Arjun Mehta",
+   "hoursAgo": 50,
+   "text": "Solo founder here. The info session last week was really helpful."
+  },
+  {
+   "id": "c37",
+   "postId": "p12",
+   "author": "Sofia Martinez",
+   "hoursAgo": 70,
+   "text": "So excited for this. Is it open to grad students too?"
+  },
+  {
+   "id": "c38",
+   "postId": "p12",
+   "author": "Priya Raman",
+   "hoursAgo": 66,
+   "text": "Yes, last year there were a lot of grad students.",
+   "parentId": "c37"
+  },
+  {
+   "id": "c39",
+   "postId": "p12",
+   "author": "Zoe Taylor",
+   "hoursAgo": 60,
+   "text": "Business casual means no hoodies, right?"
+  },
+  {
+   "id": "c40",
+   "postId": "p13",
+   "author": "Aisha Patel",
+   "hoursAgo": 90,
+   "text": "How many printed copies should we bring?"
+  },
+  {
+   "id": "c41",
+   "postId": "p13",
+   "author": "Emma Johnson",
+   "hoursAgo": 85,
+   "text": "Three copies worked for my group last time.",
+   "parentId": "c40"
+  },
+  {
+   "id": "c12",
+   "postId": "p14",
+   "author": "Grace Liu",
+   "hoursAgo": 9,
+   "text": "Thanks for the heads-up. Is the bouldering area still open?"
+  },
+  {
+   "id": "c42",
+   "postId": "p14",
+   "author": "Kwame Mensah",
+   "hoursAgo": 8,
+   "text": "Good timing, I needed a rest weekend anyway."
+  },
+  {
+   "id": "c43",
+   "postId": "p14",
+   "author": "Grace Liu",
+   "hoursAgo": 6,
+   "text": "Can't wait to see the new routes on Monday."
+  },
+  {
+   "id": "c13",
+   "postId": "p15",
+   "author": "Emma Johnson",
+   "hoursAgo": 30,
+   "text": "Great pick. We used think-alouds in my psych research lab too."
+  },
+  {
+   "id": "c44",
+   "postId": "p15",
+   "author": "Aisha Patel",
+   "hoursAgo": 26,
+   "text": "The section on concurrent vs. retrospective think-aloud is really useful."
+  },
+  {
+   "id": "c45",
+   "postId": "p15",
+   "author": "Priya Raman",
+   "hoursAgo": 22,
+   "text": "Are we discussing this in Thursday's meeting?"
+  }
+ ]
+}

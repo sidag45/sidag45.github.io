@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="Floor map of Hornbake Library, ground floor, with room 0302 highlighted">
+  <rect width="1200" height="675" fill="#f4f1ec"/>
+  <g fill="none" stroke="#3b3838" stroke-width="6">
+    <rect x="80" y="80" width="1040" height="515" rx="6"/>
+    <path d="M80 330 H1120"/>
+    <path d="M330 80 V330 M560 80 V330 M820 80 V330"/>
+    <path d="M300 330 V595 M640 330 V595 M900 330 V595"/>
+  </g>
+  <rect x="640" y="330" width="260" height="265" fill="#f20018" opacity="0.18"/>
+  <rect x="640" y="330" width="260" height="265" fill="none" stroke="#d10014" stroke-width="8"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#3b3838" font-size="30">
+    <text x="205" y="215" text-anchor="middle">0306</text>
+    <text x="445" y="215" text-anchor="middle">0304</text>
+    <text x="690" y="215" text-anchor="middle">Stairs</text>
+    <text x="970" y="215" text-anchor="middle">0300</text>
+    <text x="190" y="470" text-anchor="middle">0308</text>
+    <text x="470" y="470" text-anchor="middle">0305</text>
+    <text x="1010" y="470" text-anchor="middle">Lobby</text>
+  </g>
+  <text x="770" y="455" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="54" fill="#b80018">0302</text>
+  <text x="770" y="505" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="26" fill="#b80018">Midterm here</text>
+  <path d="M1060 640 V600" stroke="#3b3838" stroke-width="6" marker-end="url(#a)"/>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#3b3838"/></marker></defs>
+  <text x="1000" y="660" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#3b3838">Main entrance</text>
+  <text x="80" y="50" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="30" fill="#3b3838">Hornbake Library · Ground floor (sample map)</text>
+</svg>

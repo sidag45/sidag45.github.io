@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" aria-hidden="true">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#d5dde3" stroke-width="2"/></pattern>
+  </defs>
+  <rect width="800" height="450" fill="#e6ebee"/>
+  <rect width="800" height="450" fill="url(#grid)"/>
+  <path d="M120 360 Q330 40 590 250" fill="none" stroke="#9fc1dd" stroke-width="5" stroke-dasharray="12 12"/>
+  <g transform="translate(120 330)"><circle r="34" fill="#fbfcfd" stroke="#b9c4cc" stroke-width="4"/><path d="M-22 -8 L4 -20 L18 6 L-4 22 Z" fill="none" stroke="#b9c4cc" stroke-width="3"/></g>
+  <g transform="translate(600 250)">
+    <path d="M-70 0 H70 L52 150 H-52 Z" fill="#2d6b70"/>
+    <rect x="-78" y="-12" width="156" height="20" rx="6" fill="#1d4a4e"/>
+    <path d="M-40 30 V130 M0 30 V130 M40 30 V130" stroke="#1d4a4e" stroke-width="6"/>
+  </g>
+  <text x="40" y="80" font-family="Arial Narrow, Arial, sans-serif" font-weight="700" font-size="64" fill="#1c2a35">Paper Toss</text>
+  <rect x="40" y="96" width="150" height="10" fill="#e6ad1f"/>
+</svg>
