@@ -111,7 +111,7 @@ Each group's banner is a mesh gradient from `meshGradient()` in `app/src/views/f
 
 ## Fonts
 
-Body text uses **Inter** and headings use **Agdasima**, both from Google Fonts (`<link>` in each HTML page). Inter's metrics put text in the vertical middle of buttons on every browser, so no font workarounds are needed. Use the existing button classes (`.btn`, `.chip`, `.action`, `.link-btn` and so on) for new buttons.
+Body text uses **Inter** and headings use **Host Grotesk**, both from Google Fonts (`<link>` in each HTML page). Inter's metrics put text in the vertical middle of buttons on every browser, so no font workarounds are needed. Use the existing button classes (`.btn`, `.chip`, `.action`, `.link-btn` and so on) for new buttons.
 
 ## Games and safety
 
