@@ -90,7 +90,7 @@ Each page is its own HTML file with `<body data-page="...">`, so links like `gro
 - `app/public/data/onboarding-options.json`: sports and rec choices from UMD RecWell (club sports, intramurals, fitness, Adventure Program) and a curated interests list, each with default picks.
 - `app/public/data/comments.json`: sample comments; posts also carry a sample `likes` count. Share uses the device's share sheet where there is one, otherwise it copies the post link. A post with `"fixedDates": true` (the tennis meetup, whose date is on a poster) keeps its event date when the sample dates shift.
 - `app/public/data/people.json`: fictional sample students for Friends. `app/public/data/listings.json`: sample Buy & Sell listings. `app/public/data/games.json`: games bundled with TerpFeed (Paper Toss, in `app/public/games/paper-toss/`).
-- `app/public/media/`: sample post images (SVG), a 9-second sample video with captions, link-preview thumbnails and Buy & Sell category images.
+- `app/public/media/`: sample post images (SVG), a 9-second sample video with captions, and link-preview thumbnails. `app/public/media/market-photos/`: one photo per Buy & Sell listing, named after the listing id.
 - Accounts, follows, saved posts, RSVPs, friend requests, listings and settings are stored in the browser's localStorage. Uploaded games and listing photos go in IndexedDB. There is no server, so accounts exist only in the browser that created them, and passwords are checked for format but not stored.
 
 ## Pastel palette and theme button

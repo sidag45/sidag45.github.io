@@ -20,7 +20,7 @@
    "pickup": "Stamp Student Union",
    "sellerId": "jordan-alvarez",
    "daysAgo": 1,
-   "image": "media/market/electronics.svg"
+   "image": "media/market-photos/calc-ti84.jpg"
   },
   {
    "id": "cmsc132-book",
@@ -32,7 +32,7 @@
    "pickup": "McKeldin Library",
    "sellerId": "ethan-brooks",
    "daysAgo": 2,
-   "image": "media/market/textbooks.svg"
+   "image": "media/market-photos/cmsc132-book.jpg"
   },
   {
    "id": "iclicker",
@@ -44,7 +44,7 @@
    "pickup": "Hornbake Library",
    "sellerId": "noah-williams",
    "daysAgo": 3,
-   "image": "media/market/electronics.svg"
+   "image": "media/market-photos/iclicker.jpg"
   },
   {
    "id": "mini-fridge",
@@ -56,7 +56,7 @@
    "pickup": "Denton Hall",
    "sellerId": "maya-chen",
    "daysAgo": 1,
-   "image": "media/market/dorm.svg"
+   "image": "media/market-photos/mini-fridge.avif"
   },
   {
    "id": "desk-lamp",
@@ -68,7 +68,7 @@
    "pickup": "South Campus Commons",
    "sellerId": "zoe-taylor",
    "daysAgo": 4,
-   "image": "media/market/dorm.svg"
+   "image": "media/market-photos/desk-lamp.avif"
   },
   {
    "id": "study-desk",
@@ -80,7 +80,7 @@
    "pickup": "Courtyards",
    "sellerId": "sofia-martinez",
    "daysAgo": 5,
-   "image": "media/market/furniture.svg"
+   "image": "media/market-photos/study-desk.avif"
   },
   {
    "id": "desk-chair",
@@ -92,7 +92,7 @@
    "pickup": "Leonardtown",
    "sellerId": "diego-santos",
    "daysAgo": 2,
-   "image": "media/market/furniture.svg"
+   "image": "media/market-photos/desk-chair.jpg"
   },
   {
    "id": "futon",
@@ -104,7 +104,7 @@
    "pickup": "University View",
    "sellerId": "arjun-mehta",
    "daysAgo": 6,
-   "image": "media/market/furniture.svg"
+   "image": "media/market-photos/futon.jpg"
   },
   {
    "id": "road-bike",
@@ -116,7 +116,7 @@
    "pickup": "Eppley Recreation Center",
    "sellerId": "kwame-mensah",
    "daysAgo": 3,
-   "image": "media/market/bikes.svg"
+   "image": "media/market-photos/road-bike.webp"
   },
   {
    "id": "scooter-helmet",
@@ -128,7 +128,7 @@
    "pickup": "Iribe Center",
    "sellerId": "grace-liu",
    "daysAgo": 1,
-   "image": "media/market/bikes.svg"
+   "image": "media/market-photos/scooter-helmet.avif"
   },
   {
    "id": "lab-coat",
@@ -140,7 +140,7 @@
    "pickup": "Chemistry Building",
    "sellerId": "hana-kim",
    "daysAgo": 7,
-   "image": "media/market/clothing.svg"
+   "image": "media/market-photos/lab-coat.jpg"
   },
   {
    "id": "umd-hoodie",
@@ -152,7 +152,7 @@
    "pickup": "Stamp Student Union",
    "sellerId": "liam-oconnor",
    "daysAgo": 2,
-   "image": "media/market/clothing.svg"
+   "image": "media/market-photos/umd-hoodie.jpg"
   },
   {
    "id": "monitor",
@@ -164,7 +164,7 @@
    "pickup": "Iribe Center",
    "sellerId": "omar-haddad",
    "daysAgo": 4,
-   "image": "media/market/electronics.svg"
+   "image": "media/market-photos/monitor.jpg"
   },
   {
    "id": "storage-bins",
@@ -176,7 +176,7 @@
    "pickup": "Ellicott Hall",
    "sellerId": "emma-johnson",
    "daysAgo": 6,
-   "image": "media/market/dorm.svg"
+   "image": "media/market-photos/storage-bins.jpg"
   },
   {
    "id": "inst-books",
@@ -188,7 +188,7 @@
    "pickup": "Hornbake Library",
    "sellerId": "priya-raman",
    "daysAgo": 3,
-   "image": "media/market/textbooks.svg"
+   "image": "media/market-photos/inst-books.jpg"
   },
   {
    "id": "whiteboard",
@@ -200,7 +200,7 @@
    "pickup": "Annapolis Hall",
    "sellerId": "aisha-patel",
    "daysAgo": 5,
-   "image": "media/market/other.svg"
+   "image": "media/market-photos/whiteboard.jpg"
   }
  ]
 }

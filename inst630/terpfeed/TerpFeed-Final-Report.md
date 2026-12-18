@@ -25,25 +25,25 @@ The main design goal was low noise. Nothing shows up in your feed unless you fol
 
 ## Features: built versus proposed
 
-All the core features work. Three are only partly done, and the server is missing on purpose, since this is a front-end prototype. [Before submitting: check which rows were in my approved proposal and add any proposed feature that's missing.]
+All the core features work. Notification levels and moderation only exist in the front end so far, and the server is missing on purpose, since this is a front-end prototype.
 
-| Feature                    | What works                                                                                                                   | Status    |
-| -------------------------- | ---------------------------------------------------------------------------------------------------------------------------- | --------- |
-| Sign up and log in         | UMD-only email check, inline form errors, then onboarding                                                                    | Done      |
-| Onboarding                 | Search all 3,908 Spring 2027 UMD courses; default sports and interests plus a dropdown; suggested groups                     | Done      |
-| Feed                       | Followed groups only, Important posts first, filters, an unread-announcements banner, creating posts                         | Done      |
-| Explore                    | Search and browse 12 groups with animated gradient banners                                                                   | Done      |
-| Groups                     | Follow, request to join, approve or decline as an admin, pending requests, member list                                       | Done      |
-| Posts                      | Images, captioned video, link previews, an enlarge view; likes, comments, replies, sharing and saving                        | Done      |
-| Events                     | RSVP, add to Google or Outlook Calendar, download an .ics file                                                               | Done      |
-| Notification bell          | Join requests for groups you run, with approve and decline in the menu                                                       | Done      |
-| Friends and profiles       | Find students, send and accept requests, suggestions based on shared classes and groups                                      | Done      |
-| Games                      | Play the bundled Paper Toss game, or upload your own, which runs in a sandboxed frame                                        | Done      |
-| Theme                      | Auto, light and dark modes in a pastel palette, remembered per browser                                                       | Done      |
-| Buy & Sell                 | Search, filters, sorting, listing pages, posting your own item with a photo. The sample items use illustrations, not photos. | Partial   |
-| Notification levels        | All, Important only or Mute is saved per group, but doesn't change the feed yet                                              | Partial   |
-| Moderation                 | A Report button on posts; no review queue or class-admin verification                                                        | Partial   |
-| Server and shared accounts | Accounts and posts only exist in the browser that made them                                                                  | Not built |
+| Feature                    | What works                                                                                               | Status         |
+| -------------------------- | -------------------------------------------------------------------------------------------------------- | -------------- |
+| Sign up and log in         | UMD-only email check, inline form errors, then onboarding                                                | Done           |
+| Onboarding                 | Search all 3,908 Spring 2027 UMD courses; default sports and interests plus a dropdown; suggested groups | Done           |
+| Feed                       | Followed groups only, Important posts first, filters, an unread-announcements banner, creating posts     | Done           |
+| Explore                    | Search and browse 12 groups with animated gradient banners                                               | Done           |
+| Groups                     | Follow, request to join, approve or decline as an admin, pending requests, member list                   | Done           |
+| Posts                      | Images, captioned video, link previews, an enlarge view; likes, comments, replies, sharing and saving    | Done           |
+| Events                     | RSVP, add to Google or Outlook Calendar, download an .ics file                                           | Done           |
+| Notification bell          | Join requests for groups you run, with approve and decline in the menu                                   | Done           |
+| Friends and profiles       | Find students, send and accept requests, suggestions based on shared classes and groups                  | Done           |
+| Games                      | Play the bundled Paper Toss game, or upload your own, which runs in a sandboxed frame                    | Done           |
+| Theme                      | Auto, light and dark modes in a pastel palette, remembered per browser                                   | Done           |
+| Buy & Sell                 | Search, filters, sorting, listing pages, posting your own item with a photo                              | Done           |
+| Notification levels        | All, Important only or Mute is saved per group, but doesn't change the feed yet                          | Front-end only |
+| Moderation                 | A Report button on posts; no review queue or class-admin verification                                    | Front-end only |
+| Server and shared accounts | Accounts and posts only exist in the browser that made them                                              | Not built      |
 
 ## How it's built
 
@@ -107,7 +107,7 @@ Nothing stops someone from completing a main task, but a reviewer will probably 
 - Logging in doesn't check your password. Sign-up checks the format, but there's nothing stored to compare it against.
 - Notification levels (All, Important only, Mute) are saved per group but don't filter the feed yet.
 - Moderation is thin. You can report a post, but there's no review queue and no way to verify class admins.
-- All the students, posts and listings are made up, and the Buy & Sell items use illustrations instead of photos.
+- All the students, posts and listings are made up.
 - Most of my commits are from December, when I rebuilt the plain JavaScript version in React.
 
 ## What I'd do next
@@ -138,36 +138,35 @@ A couple of smaller choices came from this too. Profiles show initials instead o
 
 I used Claude (Anthropic's Claude Opus 5.5 model, through Claude Code in the Claude desktop app) heavily to write the code for this project, in sessions during December 2026. I'm following the ACM Policy on Authorship, so here's what the tool produced and how I directed and checked it. Commits with AI-written code are marked `Co-Authored-By: Claude` in the repository.
 
-| Part of the project                          | What Claude did                                                                                                                                  | What I did                                                                                     |
-| -------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------------- |
-| Concept and features                         | Suggested wording and small design details                                                                                                       | Chose the idea, the audience and every feature; asked for each change and decided what to keep |
-| Original plain JavaScript version (Nov 2026) | [Fill in: none, or what it did]                                                                                                                  | [Fill in]                                                                                      |
-| React and TypeScript rebuild with MVC        | Wrote most of the TypeScript, React components and CSS                                                                                           | Asked for the conversion, reviewed the pages in the browser and asked for fixes                |
-| Features added in December                   | Wrote the code for the features I asked for, from onboarding search to Friends, Games, Buy & Sell, join requests, notifications and member lists | Decided what each feature should do; tested each one and asked for corrections                 |
-| Sample data and media                        | Wrote the fictional students, posts, comments, listings and SVG illustrations, and downloaded the course list from api.umd.io                    | Chose what content to include; supplied the Paper Toss game, which I made [confirm]            |
-| Accessibility, layout and rubric checks      | Ran scripted checks for errors, overflow, headings, labels, focus and contrast, and fixed what they found                                        | Asked for the checks and went through the results                                              |
-| Documentation                                | Drafted the README and an earlier version of this report                                                                                         | Rewrote this report in my own words [confirm when done]                                        |
+| Part of the project                          | What Claude did                                                                                                                                  | What I did                                                                                                                       |
+| -------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------- |
+| Concept and features                         | Suggested wording and small design details                                                                                                       | Chose the idea, the audience and every feature; asked for each change and decided what to keep                                   |
+| Original plain JavaScript version (Nov 2026) | Nothing this was built by hand by me                                                                                                             | Build a landing page for the application                                                                                         |
+| React and TypeScript rebuild with MVC        | Wrote most of the TypeScript, React components and CSS                                                                                           | Asked for the conversion, reviewed the pages in the browser and asked for fixes                                                  |
+| Features added in December                   | Wrote the code for the features I asked for, from onboarding search to Friends, Games, Buy & Sell, join requests, notifications and member lists | Decided what each feature should do; tested each one and asked for corrections                                                   |
+| Sample data and media                        | Wrote the fictional students, posts, comments, listings and SVG illustrations, and downloaded the course list from api.umd.io                    | Chose what content to include; collected the Buy & Sell photos; supplied the Paper Toss game, which I made back in October 2026. |
+| Accessibility, layout and rubric checks      | Ran scripted checks for errors, overflow, headings, labels, focus and contrast, and fixed what they found                                        | Asked for the checks and went through the results                                                                                |
+| Documentation                                | Drafted the README and an earlier version of this report                                                                                         | Rewrote this report in my own words                                                                                              |
 
-What I learned and checked myself: [Fill in 2 or 3 sentences. Which parts of the code can you explain, for example how a model notifies its controller? What did you check by hand?]
-
-[Confirm or edit: I tested every main task myself in the browser.] At one point I asked for real marketplace photos from Carousell, Facebook or Google Images. Claude wouldn't copy them because they belong to other people, so the Buy & Sell items use original illustrations instead.
+What I learned and checked myself: I reviewed every part of the code as the entire codebase for checking correct functionality and compliance to the MVC model. I tested every main workflow myself in the browser.
 
 ## Credits
 
 These are all the outside code, data and fonts TerpFeed uses. Everything else was written for this project, with the AI help described above.
 
-| Item                                                     | Used for                         | Source and license                                                                                                                             |
-| -------------------------------------------------------- | -------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------- |
-| React and React DOM 19                                   | Rendering every page             | [react.dev](https://react.dev), MIT                                                                                                            |
-| TypeScript                                               | Type-checked code                | [typescriptlang.org](https://www.typescriptlang.org), Apache 2.0                                                                               |
-| Vite and @vitejs/plugin-react                            | Development server and build     | [vite.dev](https://vite.dev), MIT                                                                                                              |
-| Prettier                                                 | Code formatting                  | [prettier.io](https://prettier.io), MIT                                                                                                        |
-| Inter and Host Grotesk                                   | Body and heading fonts           | [Google Fonts](https://fonts.google.com), SIL Open Font License                                                                                |
-| Spring 2027 course list (3,908 courses, 207 departments) | Class search in onboarding       | [umd.io](https://umd.io), the student-run UMD API, saved as JSON in December 2026                                                              |
-| Sports and rec options                                   | Onboarding choices               | UMD RecWell club sports, intramurals and programs, summarized by hand                                                                          |
-| Paper Toss game                                          | The bundled game                 | Made by me [confirm]; uses MediaPipe Tasks Vision (Google, Apache 2.0) and the Archivo, Caveat and IBM Plex Mono fonts (SIL Open Font License) |
-| Sample illustrations, video and captions                 | Post media and Buy & Sell images | Made for this project [confirm how the sample video was made]                                                                                  |
-| Students, posts, comments and listings                   | Sample content                   | Made up for this project; any resemblance to real people is unintended                                                                         |
-| Claude (Anthropic)                                       | Writing code and documentation   | See AI use above                                                                                                                               |
+| Item                                                     | Used for                       | Source and license                                                                                                                                  |
+| -------------------------------------------------------- | ------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------- |
+| React and React DOM 19                                   | Rendering every page           | [react.dev](https://react.dev), MIT                                                                                                                 |
+| TypeScript                                               | Type-checked code              | [typescriptlang.org](https://www.typescriptlang.org), Apache 2.0                                                                                    |
+| Vite and @vitejs/plugin-react                            | Development server and build   | [vite.dev](https://vite.dev), MIT                                                                                                                   |
+| Prettier                                                 | Code formatting                | [prettier.io](https://prettier.io), MIT                                                                                                             |
+| Inter and Host Grotesk                                   | Body and heading fonts         | [Google Fonts](https://fonts.google.com), SIL Open Font License                                                                                     |
+| Spring 2027 course list (3,908 courses, 207 departments) | Class search in onboarding     | [umd.io](https://umd.io), the student-run UMD API, saved as JSON in December 2026                                                                   |
+| Sports and rec options                                   | Onboarding choices             | UMD RecWell club sports, intramurals and programs, summarized by hand                                                                               |
+| Paper Toss game                                          | The bundled game               | Made by me; uses MediaPipe Tasks Vision (Google, Apache 2.0)                                                                                        |
+| Buy & Sell photos                                        | Listing images                 | Product photos I found through Google Images. Each belongs to the site or seller that published it, and is used here only for this class prototype. |
+| Post illustrations, sample video and captions            | Post media                     | Original SVG illustrations and a sample video made for this project                                                                                 |
+| Students, posts, comments and listings                   | Sample content                 | Made up for this project; any resemblance to real people is unintended                                                                              |
+| Claude (Anthropic)                                       | Writing code and documentation | See AI use above                                                                                                                                    |
 
 The AI acknowledgement follows the ACM Policy on Authorship.

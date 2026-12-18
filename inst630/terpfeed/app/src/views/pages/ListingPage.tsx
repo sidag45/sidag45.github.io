@@ -40,9 +40,7 @@ export function ListingPage() {
       </a>
       <div className="listing-detail">
         <div className={`listing-detail__image ${l.sold ? "is-sold" : ""}`}>
-          {c.image ? (
-            <img src={c.image} alt={l.hasPhoto ? `Photo of ${l.title}` : `Illustration for ${l.category}`} />
-          ) : null}
+          {c.image ? <img src={c.image} alt={`Photo of ${l.title}`} /> : null}
           {l.sold && <span className="listing-detail__sold">Sold</span>}
         </div>
 
