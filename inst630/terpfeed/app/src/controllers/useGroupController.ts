@@ -37,6 +37,16 @@ export function useGroupController() {
   const state = actions.membership(group);
   const isMember = state === "member" || state === "admin";
   const isAdmin = state === "admin";
+  const followerCount = group.followers + (isMember ? 1 : 0) + membership.approvedCount(group.id);
+  // Members we can name: sample students in this group plus anyone you approved (newest first).
+  // The total is the group's sample count, so most members aren't listed by name.
+  const approved = membership.approvedIds(group.id);
+  const named = [
+    ...approved.slice().reverse(),
+    ...friends.people.filter((p) => p.groups.includes(group.id) && !approved.includes(p.id)).map((p) => p.id),
+  ]
+    .map((id) => friends.getPerson(id))
+    .filter((p): p is Person => !!p);
 
   return {
     status,
@@ -46,7 +56,12 @@ export function useGroupController() {
     user: auth.getUser()?.name ?? null,
     bannerIds: content.groups.map((g) => g.id),
     // The sample member count, plus you if you're in, plus anyone you've approved as an admin.
-    followerCount: group.followers + (isMember ? 1 : 0) + membership.approvedCount(group.id),
+    followerCount,
+    members: {
+      total: followerCount,
+      you: isMember ? { name: auth.getUser()?.name ?? "You", role: isAdmin ? "Admin" : "Member" } : null,
+      people: named.map((p) => ({ person: p, newlyApproved: approved.includes(p.id) })),
+    },
     notif: prefs.getNotif(group.id),
     pinned: sortPosts(posts.filter((p) => p.pinned)),
     recent: sortPosts(posts.filter((p) => !p.pinned)),

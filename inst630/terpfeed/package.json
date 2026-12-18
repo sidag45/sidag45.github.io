@@ -8,8 +8,8 @@
     "typecheck": "tsc --noEmit",
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
-    "format": "prettier --write src \"*.html\" vite.config.ts README.md",
-    "format:check": "prettier --check src \"*.html\" vite.config.ts README.md"
+    "format": "prettier --write app/src \"app/*.html\" vite.config.ts README.md",
+    "format:check": "prettier --check app/src \"app/*.html\" vite.config.ts README.md"
   },
   "dependencies": {
     "react": "^19.3.1",

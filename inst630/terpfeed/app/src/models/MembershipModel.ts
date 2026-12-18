@@ -124,6 +124,16 @@ export class MembershipModel extends Observable {
     this.resolve(groupId, personId);
     this.notify();
   }
+  /** People you've let into a group, as an admin. */
+  approvedIds(groupId: string): string[] {
+    return read<Record<string, string[]>>(KEYS.approved, {})[groupId] ?? [];
+  }
+  /** Groups a student joined because you approved them (so their profile lists them). */
+  approvedGroupsFor(personId: string): string[] {
+    return Object.entries(read<Record<string, string[]>>(KEYS.approved, {}))
+      .filter(([, ids]) => ids.includes(personId))
+      .map(([groupId]) => groupId);
+  }
   /** Members you've let in, added to the sample member count. */
   approvedCount(groupId: string): number {
     return (read<Record<string, string[]>>(KEYS.approved, {})[groupId] ?? []).length;

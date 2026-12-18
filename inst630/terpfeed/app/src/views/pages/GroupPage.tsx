@@ -3,6 +3,7 @@ import type { NotifLevel } from "../../models/types";
 import { EmptyState, EventRow, GroupIcon, JoinButton, LoadError, Loading, SideNote } from "../components/common";
 import { PendingRequests } from "../components/AdminPanel";
 import { Composer } from "../components/Composer";
+import { MembersCard } from "../components/MembersCard";
 import { PostCard } from "../components/PostCard";
 import { initials } from "../format";
 import { MeshBanner } from "../components/MeshBanner";
@@ -119,6 +120,7 @@ export function GroupPage() {
             <h3>About</h3>
             <p className="muted m-0">{group.description}</p>
           </section>
+          <MembersCard total={c.members.total} you={c.members.you} people={c.members.people} />
           <section className="card widget">
             <h3>Upcoming events</h3>
             {c.upcoming.length ? (

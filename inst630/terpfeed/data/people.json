@@ -79,9 +79,7 @@
     "Gaming",
     "Esports"
    ],
-   "groups": [
-    "hackers"
-   ]
+   "groups": []
   },
   {
    "id": "sofia-martinez",
@@ -99,8 +97,7 @@
     "Volunteering"
    ],
    "groups": [
-    "women-in-tech",
-    "startup-shell"
+    "women-in-tech"
    ]
   },
   {
@@ -118,7 +115,6 @@
     "Climbing"
    ],
    "groups": [
-    "xr-lab",
     "climbing"
    ]
   },
@@ -136,9 +132,7 @@
     "Photography",
     "UX Design"
    ],
-   "groups": [
-    "ux-club"
-   ]
+   "groups": []
   },
   {
    "id": "liam-oconnor",
@@ -154,9 +148,7 @@
     "Entrepreneurship",
     "Finance"
    ],
-   "groups": [
-    "startup-shell"
-   ]
+   "groups": []
   },
   {
    "id": "aisha-patel",
@@ -212,7 +204,6 @@
     "Climbing"
    ],
    "groups": [
-    "hackers",
     "climbing"
    ]
   },
@@ -250,8 +241,7 @@
     "Dance"
    ],
    "groups": [
-    "ux-research",
-    "ux-club"
+    "ux-research"
    ]
   },
   {
@@ -269,7 +259,6 @@
     "Hackathons"
    ],
    "groups": [
-    "xr-lab",
     "hackers"
    ]
   },
@@ -309,8 +298,7 @@
    ],
    "groups": [
     "inst630",
-    "terp-tennis",
-    "startup-shell"
+    "terp-tennis"
    ]
   }
  ]

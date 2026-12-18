@@ -2699,3 +2699,54 @@ fieldset.field legend {
   font-size: 1.15rem;
   margin-bottom: 8px;
 }
+
+/* ---------- Members card on group pages ---------- */
+.members__h {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.members__total {
+  padding: 2px 10px;
+  border-radius: 999px;
+  background: var(--surface-2);
+  color: var(--text-muted);
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+.members__list {
+  list-style: none;
+  margin: 0 0 8px;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.members__list li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.members__list .avatar {
+  flex: none;
+}
+.members__who {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  line-height: 1.25;
+}
+.members__who a,
+.members__who strong {
+  color: var(--text);
+  font-weight: 700;
+  font-size: 0.92rem;
+  text-decoration: none;
+}
+.members__who a:hover {
+  text-decoration: underline;
+}
+.members__more {
+  margin: 8px 0 0;
+}
