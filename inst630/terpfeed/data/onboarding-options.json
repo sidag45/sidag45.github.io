@@ -1,0 +1,225 @@
+{
+ "sports": {
+  "source": "UMD RecWell club directory, intramural calendar, group fitness schedule and Adventure Program (recwell.umd.edu), Dec 2026",
+  "defaults": [
+   "Tennis",
+   "Running",
+   "Climbing",
+   "Soccer (7v7)",
+   "Basketball (5v5)",
+   "Pickleball",
+   "Ultimate Frisbee (Women)",
+   "Yoga",
+   "Weight Room",
+   "Adventure Trips"
+  ],
+  "groups": [
+   {
+    "label": "Club sports",
+    "items": [
+     "Badminton",
+     "Ballroom Dance",
+     "Barbell",
+     "Baseball",
+     "Basketball (Men)",
+     "Basketball (Women)",
+     "Bowling",
+     "Boxing",
+     "Brazilian Jiu-Jitsu",
+     "Climbing",
+     "Crew (Men)",
+     "Crew (Women)",
+     "Cricket",
+     "Cycling",
+     "Dodgeball",
+     "Equestrian",
+     "Fencing",
+     "Field Hockey",
+     "Figure Skating",
+     "Flag Football",
+     "Golf",
+     "Gymnastics",
+     "Ice Hockey (Men)",
+     "Ice Hockey (Women)",
+     "Lacrosse (Men)",
+     "Lacrosse (Women)",
+     "Martial Arts",
+     "Paintball",
+     "Roundnet",
+     "Rugby (Men)",
+     "Rugby (Women)",
+     "Running",
+     "Sailing",
+     "Soccer (Men)",
+     "Soccer (Women)",
+     "Softball",
+     "Swim",
+     "Table Tennis",
+     "Tennis",
+     "Triathlon",
+     "Ultimate Frisbee (Men)",
+     "Ultimate Frisbee (Women)",
+     "Volleyball (Men)",
+     "Volleyball (Women)",
+     "Water Polo",
+     "Wrestling",
+     "Wushu",
+     "Sports Officiating"
+    ]
+   },
+   {
+    "label": "Intramural sports",
+    "items": [
+     "Soccer (7v7)",
+     "Soccer (11v11)",
+     "Futsal (5v5)",
+     "Basketball (3v3)",
+     "Basketball (5v5)",
+     "Volleyball (4v4)",
+     "Volleyball (6v6)",
+     "Flag Football (7v7)",
+     "Flag Football (4v4)",
+     "Wallyball (3v3)",
+     "Pickleball",
+     "Racquetball",
+     "Dodgeball Tournament",
+     "Cricket Tournament",
+     "Badminton Tournament",
+     "Ultimate Frisbee Tournament",
+     "Softball Tournament"
+    ]
+   },
+   {
+    "label": "Fitness",
+    "items": [
+     "Group Fitness",
+     "Weight Room",
+     "Personal Training",
+     "Indoor Cycling",
+     "Boxing Fitness (UBOX)",
+     "BodyPump",
+     "BodyCombat",
+     "Core",
+     "DanceFit",
+     "Pilates",
+     "Barre",
+     "Strength & Conditioning",
+     "Yoga",
+     "Power Yoga",
+     "Paddleboard Yoga",
+     "Swimming (Aquatics)"
+    ]
+   },
+   {
+    "label": "Outdoor and adventure",
+    "items": [
+     "Adventure Trips",
+     "Climbing Wall",
+     "Bouldering",
+     "Challenge Course",
+     "Bike Shop",
+     "Wilderness First Aid"
+    ]
+   }
+  ]
+ },
+ "interests": {
+  "source": "Curated for TerpFeed",
+  "defaults": [
+   "UX Design",
+   "UX Research",
+   "Web Development",
+   "Programming",
+   "AI & Machine Learning",
+   "Hackathons",
+   "Startups",
+   "Careers",
+   "XR (Extended Reality)",
+   "Music",
+   "Volunteering",
+   "Community"
+  ],
+  "groups": [
+   {
+    "label": "Tech and design",
+    "items": [
+     "UX Design",
+     "UX Research",
+     "HCI",
+     "Web Development",
+     "Programming",
+     "Hackathons",
+     "AI & Machine Learning",
+     "Data Science",
+     "Cybersecurity",
+     "Game Development",
+     "XR (Extended Reality)",
+     "VR (Virtual Reality)",
+     "AR (Augmented Reality)",
+     "Robotics",
+     "Product Management"
+    ]
+   },
+   {
+    "label": "Career and academics",
+    "items": [
+     "Careers",
+     "Internships",
+     "Startups",
+     "Entrepreneurship",
+     "Consulting",
+     "Finance",
+     "Research",
+     "Graduate School",
+     "Pre-Law",
+     "Pre-Med",
+     "Public Policy"
+    ]
+   },
+   {
+    "label": "Arts and media",
+    "items": [
+     "Music",
+     "A Cappella",
+     "Theater",
+     "Dance",
+     "Film",
+     "Photography",
+     "Writing",
+     "Visual Arts",
+     "Journalism",
+     "Podcasting"
+    ]
+   },
+   {
+    "label": "Community and causes",
+    "items": [
+     "Community",
+     "Volunteering",
+     "Sustainability",
+     "Advocacy",
+     "Cultural Organizations",
+     "Faith & Spirituality",
+     "Greek Life",
+     "Student Government",
+     "Mentorship"
+    ]
+   },
+   {
+    "label": "Hobbies",
+    "items": [
+     "Gaming",
+     "Esports",
+     "Chess",
+     "Cooking",
+     "Board Games",
+     "Anime",
+     "Reading",
+     "Travel",
+     "Debate",
+     "Model UN"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="Illustration of a student wearing a headset in front of a projected 3D cube">
+  <rect width="1200" height="675" fill="#0f1a2e"/>
+  <g stroke="#5f8cff" stroke-width="2" opacity="0.35">
+    <path d="M0 520 L1200 520"/><path d="M0 580 L1200 580"/><path d="M0 640 L1200 640"/>
+    <path d="M600 470 L100 675 M600 470 L1100 675 M600 470 L350 675 M600 470 L850 675"/>
+  </g>
+  <g transform="translate(780 230)" fill="none" stroke-width="6" stroke-linejoin="round">
+    <path d="M0 -110 L110 -50 L110 80 L0 140 L-110 80 L-110 -50 Z" stroke="#5f8cff"/>
+    <path d="M0 -110 L0 10 M0 10 L110 -50 M0 10 L-110 -50 M0 10 L0 140" stroke="#5f8cff" opacity="0.6"/>
+    <path d="M-110 -50 L0 10 L110 -50 L0 -110 Z" fill="#f20018" fill-opacity="0.35" stroke="#f20018"/>
+  </g>
+  <circle cx="330" cy="300" r="70" fill="#e7c3a0"/>
+  <rect x="270" y="280" width="140" height="50" rx="20" fill="#f5f3f3"/>
+  <path d="M250 520 C250 410 410 410 410 520 Z" fill="#f20018"/>
+  <path d="M400 450 L560 330" stroke="#e7c3a0" stroke-width="24" stroke-linecap="round"/>
+  <text x="1150" y="640" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#a9b8d6">Student project demo · sample image</text>
+</svg>

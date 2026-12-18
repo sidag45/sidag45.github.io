@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="Illustration of a VR headset on a lab table">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1b1430"/><stop offset="1" stop-color="#3a1f4d"/></linearGradient></defs>
+  <rect width="1200" height="675" fill="url(#g)"/>
+  <rect x="0" y="470" width="1200" height="205" fill="#120d1f"/>
+  <rect x="330" y="250" width="540" height="230" rx="110" fill="#f5f3f3"/>
+  <rect x="380" y="290" width="440" height="150" rx="75" fill="#1d1d1d"/>
+  <circle cx="500" cy="365" r="48" fill="#5f8cff" opacity="0.85"/>
+  <circle cx="700" cy="365" r="48" fill="#5f8cff" opacity="0.85"/>
+  <path d="M330 330 C200 330 190 180 600 170 C1010 180 1000 330 870 330" fill="none" stroke="#c9c4d6" stroke-width="26" stroke-linecap="round"/>
+  <g fill="#f20018"><circle cx="190" cy="140" r="8"/><circle cx="1010" cy="110" r="6"/><circle cx="1080" cy="230" r="10"/><circle cx="120" cy="300" r="6"/></g>
+  <text x="1150" y="640" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#c9c4d6">Terrapin XR Lab · sample image</text>
+</svg>

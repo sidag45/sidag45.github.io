@@ -1,0 +1,317 @@
+{
+ "note": "Fictional sample students for the TerpFeed prototype.",
+ "people": [
+  {
+   "id": "maya-chen",
+   "name": "Maya Chen",
+   "major": "Information Science",
+   "year": "Junior",
+   "classes": [
+    "INST630",
+    "INST362",
+    "INST377"
+   ],
+   "interests": [
+    "UX Design",
+    "Web Development",
+    "Tennis"
+   ],
+   "groups": [
+    "inst630",
+    "ux-club",
+    "terp-tennis"
+   ]
+  },
+  {
+   "id": "jordan-alvarez",
+   "name": "Jordan Alvarez",
+   "major": "Computer Science",
+   "year": "Senior",
+   "classes": [
+    "CMSC434",
+    "CMSC422",
+    "INST630"
+   ],
+   "interests": [
+    "AI & Machine Learning",
+    "Hackathons",
+    "Running"
+   ],
+   "groups": [
+    "hackers",
+    "club-running",
+    "inst630"
+   ]
+  },
+  {
+   "id": "priya-raman",
+   "name": "Priya Raman",
+   "major": "Human-Computer Interaction (M.S.)",
+   "year": "Graduate",
+   "classes": [
+    "INST711",
+    "INST630",
+    "INST733"
+   ],
+   "interests": [
+    "UX Research",
+    "HCI",
+    "Mentorship"
+   ],
+   "groups": [
+    "inst711",
+    "ux-research",
+    "women-in-tech"
+   ]
+  },
+  {
+   "id": "ethan-brooks",
+   "name": "Ethan Brooks",
+   "major": "Computer Science",
+   "year": "Sophomore",
+   "classes": [
+    "CMSC132",
+    "CMSC216",
+    "MATH140"
+   ],
+   "interests": [
+    "Programming",
+    "Gaming",
+    "Esports"
+   ],
+   "groups": [
+    "hackers"
+   ]
+  },
+  {
+   "id": "sofia-martinez",
+   "name": "Sofia Martinez",
+   "major": "Information Science",
+   "year": "Senior",
+   "classes": [
+    "INST414",
+    "INST737",
+    "STAT100"
+   ],
+   "interests": [
+    "Data Science",
+    "Careers",
+    "Volunteering"
+   ],
+   "groups": [
+    "women-in-tech",
+    "startup-shell"
+   ]
+  },
+  {
+   "id": "kwame-mensah",
+   "name": "Kwame Mensah",
+   "major": "Mechanical Engineering",
+   "year": "Junior",
+   "classes": [
+    "ENES100",
+    "MATH140"
+   ],
+   "interests": [
+    "XR (Extended Reality)",
+    "Robotics",
+    "Climbing"
+   ],
+   "groups": [
+    "xr-lab",
+    "climbing"
+   ]
+  },
+  {
+   "id": "hana-kim",
+   "name": "Hana Kim",
+   "major": "Art and Design",
+   "year": "Sophomore",
+   "classes": [
+    "ARTT150",
+    "INST362"
+   ],
+   "interests": [
+    "Visual Arts",
+    "Photography",
+    "UX Design"
+   ],
+   "groups": [
+    "ux-club"
+   ]
+  },
+  {
+   "id": "liam-oconnor",
+   "name": "Liam O'Connor",
+   "major": "Finance",
+   "year": "Junior",
+   "classes": [
+    "BMGT110",
+    "COMM107"
+   ],
+   "interests": [
+    "Startups",
+    "Entrepreneurship",
+    "Finance"
+   ],
+   "groups": [
+    "startup-shell"
+   ]
+  },
+  {
+   "id": "aisha-patel",
+   "name": "Aisha Patel",
+   "major": "Human-Computer Interaction (M.S.)",
+   "year": "Graduate",
+   "classes": [
+    "INST711",
+    "INST733"
+   ],
+   "interests": [
+    "UX Research",
+    "Accessibility",
+    "Writing"
+   ],
+   "groups": [
+    "inst711",
+    "ux-research"
+   ]
+  },
+  {
+   "id": "noah-williams",
+   "name": "Noah Williams",
+   "major": "Kinesiology",
+   "year": "Senior",
+   "classes": [
+    "PSYC100",
+    "STAT100"
+   ],
+   "interests": [
+    "Running",
+    "Tennis",
+    "Weight Room"
+   ],
+   "groups": [
+    "club-running",
+    "terp-tennis"
+   ]
+  },
+  {
+   "id": "grace-liu",
+   "name": "Grace Liu",
+   "major": "Computer Science",
+   "year": "Junior",
+   "classes": [
+    "CMSC330",
+    "CMSC351",
+    "CMSC434"
+   ],
+   "interests": [
+    "Hackathons",
+    "Game Development",
+    "Climbing"
+   ],
+   "groups": [
+    "hackers",
+    "climbing"
+   ]
+  },
+  {
+   "id": "diego-santos",
+   "name": "Diego Santos",
+   "major": "Information Science",
+   "year": "Sophomore",
+   "classes": [
+    "INST326",
+    "INST327",
+    "INST630"
+   ],
+   "interests": [
+    "Web Development",
+    "Soccer (7v7)",
+    "Music"
+   ],
+   "groups": [
+    "inst630"
+   ]
+  },
+  {
+   "id": "emma-johnson",
+   "name": "Emma Johnson",
+   "major": "Psychology",
+   "year": "Senior",
+   "classes": [
+    "PSYC100",
+    "INST362"
+   ],
+   "interests": [
+    "UX Research",
+    "Research",
+    "Dance"
+   ],
+   "groups": [
+    "ux-research",
+    "ux-club"
+   ]
+  },
+  {
+   "id": "omar-haddad",
+   "name": "Omar Haddad",
+   "major": "Computer Engineering",
+   "year": "Junior",
+   "classes": [
+    "CMSC216",
+    "ENES100"
+   ],
+   "interests": [
+    "XR (Extended Reality)",
+    "Robotics",
+    "Hackathons"
+   ],
+   "groups": [
+    "xr-lab",
+    "hackers"
+   ]
+  },
+  {
+   "id": "zoe-taylor",
+   "name": "Zoe Taylor",
+   "major": "Journalism",
+   "year": "Sophomore",
+   "classes": [
+    "ENGL101",
+    "COMM107"
+   ],
+   "interests": [
+    "Journalism",
+    "Podcasting",
+    "Running"
+   ],
+   "groups": [
+    "club-running",
+    "women-in-tech"
+   ]
+  },
+  {
+   "id": "arjun-mehta",
+   "name": "Arjun Mehta",
+   "major": "Information Science",
+   "year": "Graduate",
+   "classes": [
+    "INST733",
+    "INST737",
+    "INST630"
+   ],
+   "interests": [
+    "Data Science",
+    "Product Management",
+    "Tennis"
+   ],
+   "groups": [
+    "inst630",
+    "terp-tennis",
+    "startup-shell"
+   ]
+  }
+ ]
+}

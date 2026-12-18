@@ -1,0 +1,20 @@
+{
+  "note": "Games bundled with TerpFeed. Students' own uploads are stored in their browser, not in this file.",
+  "games": [
+    {
+      "id": "paper-toss",
+      "title": "Paper Toss",
+      "author": "Siddharth Agarwal",
+      "description": "Office basketball, hands-free. Pinch the sheet to pick it up, make a fist three times to crumple it, then swing at the bin and open your hand. Every basket moves the bin a little farther away. Hand tracking runs in your browser through the webcam, or play with a mouse or touch.",
+      "genre": "Arcade",
+      "controls": [
+        "Hand tracking (camera)",
+        "Mouse or touch"
+      ],
+      "usesCamera": true,
+      "src": "games/paper-toss/index.html",
+      "cover": "games/paper-toss/cover.svg",
+      "added": "2026-10-08"
+    }
+  ]
+}

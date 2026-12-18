@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="Illustration of an indoor climbing wall blocked off with closed tape">
+  <rect width="1200" height="675" fill="#d8d2c8"/>
+  <path d="M0 0 H1200 V675 H0 Z" fill="#cfc8bc"/>
+  <path d="M120 0 L420 0 L360 675 L60 675 Z M520 0 L820 0 L860 675 L560 675 Z M900 0 L1200 0 L1200 675 L960 675 Z" fill="#bfb7a9"/>
+  <g>
+    <circle cx="200" cy="140" r="22" fill="#f20018"/><circle cx="300" cy="260" r="18" fill="#2a7de1"/><circle cx="230" cy="400" r="24" fill="#f2b705"/>
+    <circle cx="330" cy="520" r="20" fill="#2f9e5b"/><circle cx="640" cy="110" r="20" fill="#7a3fd1"/><circle cx="720" cy="230" r="26" fill="#f20018"/>
+    <circle cx="610" cy="360" r="18" fill="#2a7de1"/><circle cx="760" cy="480" r="22" fill="#f2b705"/><circle cx="1010" cy="170" r="20" fill="#2f9e5b"/>
+    <circle cx="1100" cy="320" r="24" fill="#f20018"/><circle cx="1040" cy="470" r="18" fill="#7a3fd1"/><circle cx="460" cy="190" r="16" fill="#2f9e5b"/>
+  </g>
+  <g transform="rotate(-8 600 340)">
+    <rect x="-60" y="290" width="1320" height="90" fill="#f2d300"/>
+    <g fill="#141212">
+      <path d="M-60 290 h60 l-60 90 z M60 290 h60 l-60 90 h-60 z M240 290 h60 l-60 90 h-60 z M960 290 h60 l-60 90 h-60 z M1140 290 h60 l-60 90 h-60 z"/>
+    </g>
+    <text x="600" y="352" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="52" fill="#141212">CLOSED THIS WEEKEND</text>
+  </g>
+  <text x="1150" y="645" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#5c564c">Climbing wall · sample image</text>
+</svg>
